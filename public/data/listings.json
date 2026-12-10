@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-09T19:58:15.995Z",
+  "lastRefreshed": "2026-12-10T21:57:42.127Z",
   "refreshCadence": "daily",
   "focusYears": [
     2022,
@@ -10,8 +10,8 @@
       "id": "us-nyc-17176",
       "year": 2022,
       "trim": "Standard",
-      "priceUsd": 226072,
-      "priceLocal": 226072,
+      "priceUsd": 220420,
+      "priceLocal": 220420,
       "currency": "USD",
       "mileage": 6652,
       "mileageUnit": "mi",
@@ -31,8 +31,8 @@
       "id": "us-nyc-20884",
       "year": 2022,
       "trim": "Standard",
-      "priceUsd": 226072,
-      "priceLocal": 226072,
+      "priceUsd": 220420,
+      "priceLocal": 220420,
       "currency": "USD",
       "mileage": 18549,
       "mileageUnit": "mi",
@@ -46,14 +46,14 @@
       "source": "TrueCar",
       "sourceUrl": "https://www.cars.com/shopping/results/?stock_type=used&makes[]=lamborghini&models[]=lamborghini-urus&year_min=2022&year_max=2022&list_price_min=192483&list_price_max=235258&maximum_distance=all&zip=10001",
       "notes": "Listed as high price vs comps",
-      "deal": "High"
+      "deal": "Fair"
     },
     {
       "id": "us-nj-21604",
       "year": 2022,
       "trim": "Standard",
-      "priceUsd": 226072,
-      "priceLocal": 226072,
+      "priceUsd": 220420,
+      "priceLocal": 220420,
       "currency": "USD",
       "mileage": 17021,
       "mileageUnit": "mi",
@@ -67,14 +67,14 @@
       "source": "CarGurus / TrueCar",
       "sourceUrl": "https://www.cars.com/shopping/results/?stock_type=used&makes[]=lamborghini&models[]=lamborghini-urus&year_min=2022&year_max=2022&list_price_min=191797&list_price_max=234418&maximum_distance=all&zip=10001",
       "notes": "Fair market ask",
-      "deal": "High"
+      "deal": "Fair"
     },
     {
       "id": "us-nj-20221",
       "year": 2022,
       "trim": "Standard",
-      "priceUsd": 226072,
-      "priceLocal": 226072,
+      "priceUsd": 220420,
+      "priceLocal": 220420,
       "currency": "USD",
       "mileage": 37398,
       "mileageUnit": "mi",
@@ -88,14 +88,14 @@
       "source": "CarGurus / TrueCar",
       "sourceUrl": "https://www.cars.com/shopping/results/?stock_type=used&makes[]=lamborghini&models[]=lamborghini-urus&year_min=2022&year_max=2022&list_price_min=180346&list_price_max=220423&maximum_distance=all&zip=10001",
       "notes": "Higher miles = stronger negotiation leverage; PPI brakes/tires",
-      "deal": "High"
+      "deal": "Fair"
     },
     {
       "id": "us-hou-17156",
       "year": 2022,
       "trim": "Standard",
-      "priceUsd": 226072,
-      "priceLocal": 226072,
+      "priceUsd": 220420,
+      "priceLocal": 220420,
       "currency": "USD",
       "mileage": 16856,
       "mileageUnit": "mi",
@@ -109,14 +109,14 @@
       "source": "Dealer",
       "sourceUrl": "https://www.cars.com/shopping/results/?stock_type=used&makes[]=lamborghini&models[]=lamborghini-urus&year_min=2022&year_max=2022&list_price_min=198349&list_price_max=242427&maximum_distance=all&zip=77001",
       "notes": "23\" Taigete, panoroof, 3D audio, red calipers · dealer VDP expired; opens live Cars.com matches",
-      "deal": "High"
+      "deal": "Fair"
     },
     {
       "id": "us-dal-16984",
       "year": 2022,
       "trim": "Standard",
-      "priceUsd": 226072,
-      "priceLocal": 226072,
+      "priceUsd": 220420,
+      "priceLocal": 220420,
       "currency": "USD",
       "mileage": 23584,
       "mileageUnit": "mi",
@@ -130,14 +130,14 @@
       "source": "Dealer CPO",
       "sourceUrl": "https://www.cars.com/shopping/results/?stock_type=used&makes[]=lamborghini&models[]=lamborghini-urus&year_min=2022&year_max=2022&list_price_min=192499&list_price_max=235276&maximum_distance=all&zip=10001",
       "notes": "Smoke-free, CARFAX certified, CPO premium worth it for coverage",
-      "deal": "High"
+      "deal": "Fair"
     },
     {
       "id": "us-irv-25479",
       "year": 2023,
       "trim": "Performante",
-      "priceUsd": 226072,
-      "priceLocal": 226072,
+      "priceUsd": 220420,
+      "priceLocal": 220420,
       "currency": "USD",
       "mileage": 11739,
       "mileageUnit": "mi",
@@ -151,14 +151,14 @@
       "source": "CarStory",
       "sourceUrl": "https://www.carstory.com/inventory/lamborghini-urus-2023-ZPBUC3ZL1PLA25479",
       "notes": "Performante premium; low supply",
-      "deal": "High"
+      "deal": "Fair"
     },
     {
       "id": "us-avg-23s",
       "year": 2023,
       "trim": "S",
-      "priceUsd": 226072,
-      "priceLocal": 226072,
+      "priceUsd": 220420,
+      "priceLocal": 220420,
       "currency": "USD",
       "mileage": 9800,
       "mileageUnit": "mi",
@@ -172,14 +172,14 @@
       "source": "CarGurus trend",
       "sourceUrl": "https://www.cars.com/shopping/results/?stock_type=used&makes[]=lamborghini&models[]=lamborghini-urus&year_min=2023&year_max=2023&list_price_min=217729&list_price_max=266114&maximum_distance=all&zip=10001",
       "notes": "Representative mid-pack 2023 S ask (~$248k)",
-      "deal": "High"
+      "deal": "Fair"
     },
     {
       "id": "uk-ph-189995",
       "year": 2023,
       "trim": "S",
       "priceUsd": 248000,
-      "priceLocal": 190080,
+      "priceLocal": 190583,
       "currency": "GBP",
       "mileage": 29000,
       "mileageUnit": "mi",
@@ -200,7 +200,7 @@
       "year": 2022,
       "trim": "Standard",
       "priceUsd": 239000,
-      "priceLocal": 183182,
+      "priceLocal": 183667,
       "currency": "GBP",
       "mileage": 28200,
       "mileageUnit": "mi",
@@ -221,7 +221,7 @@
       "year": 2023,
       "trim": "S",
       "priceUsd": 301000,
-      "priceLocal": 230701,
+      "priceLocal": 231312,
       "currency": "GBP",
       "mileage": 9800,
       "mileageUnit": "mi",
@@ -242,7 +242,7 @@
       "year": 2023,
       "trim": "S",
       "priceUsd": 308000,
-      "priceLocal": 283089,
+      "priceLocal": 283739,
       "currency": "EUR",
       "mileage": 19855,
       "mileageUnit": "km",
@@ -394,10 +394,10 @@
     "dubicars"
   ],
   "refreshNotes": [
-    "FX USD→ GBP 0.76645, EUR 0.91912, AED 3.6725 (peg)",
-    "truecar-2022: n=7, median local=161094, ≈$161094",
-    "truecar-2023: n=7, median local=161094, ≈$161094",
-    "cargurus-urus: n=796, median local=241554, ≈$241554",
+    "FX USD→ GBP 0.76848, EUR 0.92123, AED 3.6725 (peg)",
+    "truecar-2022: n=11, median local=175000, ≈$175000",
+    "truecar-2023: n=11, median local=175000, ≈$175000",
+    "cargurus-urus: n=947, median local=237061, ≈$237061",
     "autouncle-uk: unreachable (403)",
     "dubicars: unreachable (403)"
   ]
